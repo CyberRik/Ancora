@@ -15,6 +15,11 @@ updates:
     groups:
       web:
         patterns: ["*"]
+    # Major bumps (Next 16, Tailwind 4, ESLint 10, TS 7...) are migrations, not
+    # drop-in updates; do them by hand.
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"
