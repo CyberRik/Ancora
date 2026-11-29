@@ -13,11 +13,11 @@ nor Temporal, only stdlib. Workflow code uses :func:`queue_for` to route a call.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from enum import Enum
+from enum import StrEnum
 from typing import Any, Final
 
 
-class Capability(str, Enum):
+class Capability(StrEnum):
     """The class of worker a node must run on."""
 
     CPU = "cpu"
