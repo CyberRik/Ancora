@@ -43,6 +43,7 @@ nav:
   - Architecture:
       - RFC-0001 · Vision & Architecture: RFC-0001-durable-ai-runtime.md
       - RFC-0001a · Architecture Review: RFC-0001a-architecture-review.md
+      - Design Notes: design-notes.md
   - Delivery:
       - Implementation Plan: IMPLEMENTATION-PLAN.md
       - GitHub Project Plan: PROJECT-PLAN-github-issues.md
